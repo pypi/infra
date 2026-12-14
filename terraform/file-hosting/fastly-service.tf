@@ -7,6 +7,25 @@ resource "fastly_service_vcl" "files" {
     name = var.domain
   }
 
+  # Operators own the entries. Never put individual withdrawals in state.
+  dynamic "dictionary" {
+    for_each = var.enable_file_withdrawals ? [1] : []
+    content {
+      name          = "withdrawn_files"
+      force_destroy = false
+    }
+  }
+
+  dynamic "snippet" {
+    for_each = var.enable_file_withdrawals ? toset(["recv", "error"]) : toset([])
+    content {
+      name     = "File-withdrawal-${snippet.value}"
+      type     = snippet.value
+      priority = 10
+      content  = file("${path.module}/vcl/withdrawal.${snippet.value}.vcl")
+    }
+  }
+
   snippet {
     name     = "B2"
     priority = 100

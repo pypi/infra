@@ -14,6 +14,12 @@ variable "datadog_token" { type = string }
 variable "x_pypi_admin_token" { type = string }
 variable "fastly_toppops_enabled" { type = bool }
 
+variable "enable_file_withdrawals" {
+  description = "Install the private file withdrawal dictionary and edge checks."
+  type        = bool
+  default     = false
+}
+
 variable "fastly_endpoints" { type = map(any) }
 variable "domain_map" { type = map(any) }
 
