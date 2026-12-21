@@ -4,6 +4,7 @@
 provider "registry.terraform.io/backblaze/b2" {
   version = "0.14.1"
   hashes = [
+    "h1:RLHHf+Kp24lemw+ml7Y+XglcXS/EGdMIz1Bpk73dcg8=",
     "h1:h0NPIuEz6q/3hj/7/RWCwvj46XyD5Svyi3krPl/9TXc=",
     "zh:0458855ccec54924c95fa69de342d9a56ea54898fce71a82918db3fa44f07d10",
     "zh:9bbeb6d5addff2cf9600d08362ebe529d0ab8ced84c295c7b94726274e9aca73",
@@ -18,6 +19,7 @@ provider "registry.terraform.io/fastly/fastly" {
   constraints = ">= 10.1.0, 10.1.0"
   hashes = [
     "h1:GmIEcWU4q5sNaM9m01TRHAe/p3DILhElf+7LaQdbv64=",
+    "h1:Q6/4YsdxEvDCkGZCyuW/egXZH7KpbqqsC33+zUcBXLQ=",
     "zh:06fbc5c4c22819adb0ad60badf8e8c46fc084df907fddd2973ecd100cddf7f99",
     "zh:0e089406d499a48ae3d16765d3d099b87deb13173d5c771225b5b7e039d822bf",
     "zh:374d52ecf7a8a3f9ac5dd46b71c654b3a67e7ff0562882f768b2052f7c19471b",
@@ -38,6 +40,7 @@ provider "registry.terraform.io/hashicorp/aws" {
   version     = "5.13.0"
   constraints = "5.13.0"
   hashes = [
+    "h1:AJBpVaLHB2FaZVIhwkUhJt4M+gfrjMe9QFk2QiAzKFs=",
     "h1:DdmY4NUNU6J+Rls2Tsvs+P56tpZLOz/BMpcikMulTPo=",
     "zh:272a35cf751dcac35ccd512d5d024c1bee132ed7c9dc1932085127334c9c409a",
     "zh:31cc60eaa091e3ce07127d76a60bb54021a60d3d923448535178a1de00520c47",
@@ -60,6 +63,7 @@ provider "registry.terraform.io/hashicorp/aws" {
 provider "registry.terraform.io/hashicorp/time" {
   version = "0.14.2"
   hashes = [
+    "h1:eQRXh8mZFlUJfzYXKdaYRHRMhiS2cFyCfgP1mjkrtuI=",
     "h1:gnP2hptiFIHSHUFBvAFKhE/Yh5u5yVEx+P7XSB58A/E=",
     "zh:0aa1028d91041f4dceba193e3707dac57358d0063d97e20700e554758b67baca",
     "zh:32bee9f2b2678e2a0789ad86e716d09ca1d5450180b3cd8033ee7a251bfd352e",
@@ -82,6 +86,7 @@ provider "registry.terraform.io/signalsciences/sigsci" {
   constraints = "3.3.0"
   hashes = [
     "h1:DIoFVzfofY8lQSxFTw9wmQQC28PPMq+5l3xbPNw9gLc=",
+    "h1:OT3GkHLr+lXmC4B0hZ3NfrUeCetOPSJNDFZumBfJndw=",
     "zh:07c25e1cca9c13314429a8430c2e999ad94c7d5e2f2a11501ee2608182387e61",
     "zh:07daf79b672f3e0bec7b48e3ac8dcdeec02af06b10d653bd8158a74236b0746b",
     "zh:1e24a050c3d3571ec3224c4bb5c82635caf636e707b5993a1cc97c9a1f19fa8f",

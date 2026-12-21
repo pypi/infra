@@ -57,3 +57,24 @@ resource "sigsci_edge_deployment_service_backend" "ngwaf_edge_service_backend_sy
     sigsci_edge_deployment_service.ngwaf_edge_service_link,
   ]
 }
+
+# NGWAF Fastly Workspace
+
+resource "fastly_ngwaf_workspace" "ngwaf_workspace" {
+  count                           = var.activate_ngwaf_service ? 1 : 0
+  auto_enable_new_virtual_patches = false
+  client_ip_headers               = []
+  default_blocking_response_code  = 406
+  default_redirect_url            = null
+  description                     = ""
+  ip_anonymization                = null
+  mode                            = "block"
+  name                            = var.ngwaf_site_name
+  attack_signal_thresholds {
+    immediate   = false
+    one_hour    = 1800
+    one_minute  = 50
+    ten_minutes = 350
+  }
+}
+
