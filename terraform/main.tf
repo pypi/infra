@@ -1,6 +1,10 @@
 variable "linehaul_gcs_private_key" { type = string }
 variable "fastly_s3_logging" { type = map(any) }
-variable "datadog_fastly_key" { type = string; sensitive = true }
+
+variable "datadog_fastly_key" { 
+  type = string
+  sensitive = true
+}
 
 locals {
   tags = {

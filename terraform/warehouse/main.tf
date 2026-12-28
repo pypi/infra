@@ -21,7 +21,11 @@ variable "edge_security_dictionary" { type = string }
 variable "fastly_key" { type = string }
 variable "ngwaf_percent_enabled" { type = string }
 variable "datadog_token" { type = string }
-variable "datadog_fastly_key" { type = string; sensitive = true }
+
+variable "datadog_fastly_key" {
+  type = string
+  sensitive = true
+}
 
 
 locals {
