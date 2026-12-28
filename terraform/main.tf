@@ -1,6 +1,11 @@
 variable "linehaul_gcs_private_key" { type = string }
 variable "fastly_s3_logging" { type = map(any) }
 
+variable "datadog_fastly_key" { 
+  type = string
+  sensitive = true
+}
+
 locals {
   tags = {
     Application = "PyPI"
@@ -120,6 +125,7 @@ module "pypi" {
   fastly_key               = var.credentials["fastly"]
   ngwaf_percent_enabled    = 100
   datadog_token            = var.datadog_token
+  datadog_fastly_key       = var.datadog_fastly_key
 }
 
 module "test-pypi" {
@@ -157,6 +163,7 @@ module "test-pypi" {
   fastly_key               = var.credentials["fastly"]
   ngwaf_percent_enabled    = 100
   datadog_token            = var.datadog_token
+  datadog_fastly_key       = var.datadog_fastly_key
 }
 
 module "file-hosting" {

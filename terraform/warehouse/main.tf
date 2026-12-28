@@ -22,6 +22,11 @@ variable "fastly_key" { type = string }
 variable "ngwaf_percent_enabled" { type = string }
 variable "datadog_token" { type = string }
 
+variable "datadog_fastly_key" {
+  type = string
+  sensitive = true
+}
+
 
 locals {
   apex_domain = length(split(".", var.domain)) > 2 ? false : true

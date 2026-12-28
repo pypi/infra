@@ -78,3 +78,11 @@ resource "fastly_ngwaf_workspace" "ngwaf_workspace" {
   }
 }
 
+
+resource "fastly_ngwaf_alert_datadog_integration" "ngwaf_workspace_alert" {
+  count = var.activate_ngwaf_service ? 1 : 0
+  description = "Integrate NGWAF workspaces in warehouse with DD"
+  key = var.datadog_fastly_key
+  site = "us1"
+  workspace_id = fastly_ngwaf_workspace.ngwaf_workspace[0].id
+}
