@@ -48,8 +48,8 @@ resource "fastly_service_vcl" "files" {
     priority = 100
     type     = "pass"
     content  = <<-EOT
-        set var.AWSArchiveAccessKeyID = "${aws_iam_access_key.archive_storage_access_key.id}";
-        set var.AWSArchiveSecretAccessKey = "${aws_iam_access_key.archive_storage_access_key.secret}";
+        set var.AWSArchiveAccessKeyID = "${aws_iam_access_key.archive_storage_access_key_2.id}";
+        set var.AWSArchiveSecretAccessKey = "${aws_iam_access_key.archive_storage_access_key_2.secret}";
         set var.AWSArchiveBucket = "${aws_s3_bucket.archive_storage_glacier_bucket.id}";
         set var.AWSArchiveRegion = "${aws_s3_bucket.archive_storage_glacier_bucket.region}";
     EOT
