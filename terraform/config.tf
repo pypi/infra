@@ -47,8 +47,8 @@ variable "x_pypi_admin_token" {
   sensitive = true
 }
 
-variable "fastly_api_key" {
-  type = string
+variable "fastly_api" {
+  type = map(any)
   sensitive = true
 }
 
@@ -93,7 +93,7 @@ provider "aws" {
 
 
 provider "fastly" {
-  api_key = var.credentials["fastly"]
+  api_key = var.fastly_api["fastly"]
 }
 
 provider "sigsci" {
@@ -101,5 +101,5 @@ provider "sigsci" {
   corp           = "python"
   email          = var.ngwaf_email
   auth_token     = var.ngwaf_token
-  fastly_api_key = var.credentials["fastly"]
+  fastly_api_key = var.fastly_api["fastly"]
 }
