@@ -117,7 +117,7 @@ module "pypi" {
   ngwaf_token              = var.ngwaf_token
   activate_ngwaf_service   = true
   edge_security_dictionary = "Edge_Security"
-  fastly_key               = var.credentials["fastly"]
+  fastly_key               = var.fastly_api["fastly"]
   ngwaf_percent_enabled    = 100
   datadog_token            = var.datadog_token
 }
@@ -154,7 +154,7 @@ module "test-pypi" {
   ngwaf_token              = var.ngwaf_token
   activate_ngwaf_service   = true
   edge_security_dictionary = "Edge_Security"
-  fastly_key               = var.credentials["fastly"]
+  fastly_key               = var.fastly_api["fastly"]
   ngwaf_percent_enabled    = 100
   datadog_token            = var.datadog_token
 }
@@ -280,7 +280,7 @@ module "inspector" {
   ngwaf_token              = var.ngwaf_token
   activate_ngwaf_service   = true
   edge_security_dictionary = "Edge_Security"
-  fastly_key               = var.credentials["fastly"]
+  fastly_key               = var.fastly_api["fastly"]
   ngwaf_percent_enabled    = 100
 }
 
