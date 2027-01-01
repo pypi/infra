@@ -102,6 +102,7 @@ resource "aws_iam_user_policy" "archive_storage_access_policy" {
 
 resource "aws_iam_access_key" "archive_storage_access_key" {
   user = aws_iam_user.archive_storage_access_user.name
+  status = "Inactive"
 }
 
 resource "aws_iam_access_key" "archive_storage_access_key_2" {
