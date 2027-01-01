@@ -93,7 +93,7 @@ provider "aws" {
 
 
 provider "fastly" {
-  api_key = var.fastly_api_key
+  api_key = var.credentials["fastly"]
 }
 
 provider "sigsci" {
@@ -101,5 +101,5 @@ provider "sigsci" {
   corp           = "python"
   email          = var.ngwaf_email
   auth_token     = var.ngwaf_token
-  fastly_api_key = var.fastly_api_key
+  fastly_api_key = var.credentials["fastly"]
 }
